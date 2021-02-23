@@ -1,1 +1,1 @@
-![Modèle MCD de la base de données](https://drive.google.com/file/d/1DaYvSN2K3FDfIpYWxmN5fHCr2Y1M3MX0/view?usp=sharing)
+https://drive.google.com/file/d/1DaYvSN2K3FDfIpYWxmN5fHCr2Y1M3MX0/view?usp=sharing
